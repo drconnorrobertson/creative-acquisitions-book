@@ -1,0 +1,4 @@
+example_reference,invoice_date,closing_cutoff,event_date,event_type,event_amount_usd,evidence_to_match,review_question
+A101,2026-08-10,2026-09-30,2026-10-05,cash receipt,25000,Remittance and bank deposit,Does the agreement permit this receipt as evidence of collectibility?
+A102,2026-09-19,2026-09-30,2026-10-07,credit memo,5000,Service dispute record and credit memo,Was the exposure already included in the closing allowance?
+A103,2026-10-03,2026-09-30,2026-10-09,cash receipt,8000,Post-closing invoice and bank deposit,Is the receipt correctly logged as later activity?
